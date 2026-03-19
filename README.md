@@ -1,0 +1,2 @@
+# Licenta
+Lucrarea de licenta
